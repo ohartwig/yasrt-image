@@ -1,3 +1,9 @@
+## [1.5.300](https://git.ole-hartwig.eu/devops/images/yasrt/compare/1.5.299...1.5.300) (2026-11-29)
+
+### :repeat: Chores
+
+* **deps:** update dependency aarch64 to v20261129.1795948520-abaafb7d0ff4e0cbe2f69473d7b533f102a708a81b52167aec4fd7af73fcd155 ([8a2ed92](https://git.ole-hartwig.eu/devops/images/yasrt/commit/8a2ed9256557f8431b013bdb9d37ab3e4bf7b3e7))
+
 ## [1.5.299](https://git.ole-hartwig.eu/devops/images/yasrt/compare/1.5.298...1.5.299) (2026-11-29)
 
 ### :repeat: Continuous Integrations
