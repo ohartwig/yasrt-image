@@ -1,3 +1,13 @@
+## [1.5.302](https://git.ole-hartwig.eu/devops/images/yasrt/compare/1.5.301...1.5.302) (2026-11-29)
+
+### :repeat: Continuous Integrations
+
+* **deps:** update registry.ole-hartwig.eu/devops/ci-mirrors/container-scanning:8 docker digest to b1994de ([9f9a91c](https://git.ole-hartwig.eu/devops/images/yasrt/commit/9f9a91cc7b03b6b4c50036113339c163807e8e5e))
+
+### :repeat: Chores
+
+* **deps:** update registry.ole-hartwig.eu/devops/images/tumbleweed-builder:1 docker digest to 98914e9 ([c6d9c5c](https://git.ole-hartwig.eu/devops/images/yasrt/commit/c6d9c5cd29e83a9b47d8fd0a1c5a1bba8d518df8))
+
 ## [1.5.301](https://git.ole-hartwig.eu/devops/images/yasrt/compare/1.5.300...1.5.301) (2026-11-29)
 
 ### :repeat: Chores
