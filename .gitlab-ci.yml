@@ -156,7 +156,7 @@ build:buildkit:image:$CI_REGISTRY_IMAGE:
     - when: never
 
 container_scanning:
-  image: registry.ole-hartwig.eu/devops/ci-mirrors/container-scanning:8@sha256:fc8de144bc469033f74cfc779867604904631cecd0f351f43e9f95196e205252
+  image: registry.ole-hartwig.eu/devops/ci-mirrors/container-scanning:8@sha256:1607a5f411dd02648207077497565baab50a9d36e7bdcf5effaaa160b6e83686
   variables:
     TRIVY_DB_REPOSITORY: registry.ole-hartwig.eu/devops/ci-mirrors/trivy-db
     TRIVY_JAVA_DB_REPOSITORY: registry.ole-hartwig.eu/devops/ci-mirrors/trivy-java-db
