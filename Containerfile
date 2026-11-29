@@ -19,7 +19,7 @@
 # renovate: datasource=custom.tumbleweed-snapshot depName=aarch64
 ARG TW_SNAPSHOT_AARCH64=20261125.1795867219-99eea690-db96d22d446af3e9a37d05ab2ab89487c962452fdbbe0b0dcc2820d174939f96
 # renovate: datasource=custom.koh-snapshot depName=aarch64
-ARG KOH_SNAPSHOT_AARCH64=20261129.1795940674-e4d0e164c2c62cd9437bccba8daee908b0f15fdd1690f158f784d239bea065ef
+ARG KOH_SNAPSHOT_AARCH64=20261129.1795948520-abaafb7d0ff4e0cbe2f69473d7b533f102a708a81b52167aec4fd7af73fcd155
 
 FROM registry.ole-hartwig.eu/devops/images/tumbleweed-builder:1@sha256:d07491df7984c5e61d6d81724a7d851297697fd87e41d109aa4a7aa0d80530b6 AS rootfs
 ARG TW_SNAPSHOT_AARCH64
