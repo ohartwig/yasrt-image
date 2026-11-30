@@ -1,3 +1,13 @@
+## [1.5.307](https://git.ole-hartwig.eu/devops/images/yasrt/compare/1.5.306...1.5.307) (2026-11-30)
+
+### :repeat: Continuous Integrations
+
+* **deps:** update registry.ole-hartwig.eu/devops/ci-mirrors/container-scanning:8 docker digest to 9c26611 ([c437045](https://git.ole-hartwig.eu/devops/images/yasrt/commit/c43704571288d82b94a5360176661bb14d6bfde8))
+
+### :repeat: Chores
+
+* **deps:** update snapshots ([5a2e0d8](https://git.ole-hartwig.eu/devops/images/yasrt/commit/5a2e0d8cafd905375ecd74033781bc126cd67c44))
+
 ## [1.5.306](https://git.ole-hartwig.eu/devops/images/yasrt/compare/1.5.305...1.5.306) (2026-11-30)
 
 ### :repeat: Chores
