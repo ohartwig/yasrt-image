@@ -1,3 +1,9 @@
+## [1.5.306](https://git.ole-hartwig.eu/devops/images/yasrt/compare/1.5.305...1.5.306) (2026-11-30)
+
+### :repeat: Chores
+
+* **deps:** update registry.ole-hartwig.eu/devops/images/tumbleweed-builder:1 docker digest to 6997fa8 ([77f2e72](https://git.ole-hartwig.eu/devops/images/yasrt/commit/77f2e727b586e0292dca1144e10c59f31fc6994f))
+
 ## [1.5.305](https://git.ole-hartwig.eu/devops/images/yasrt/compare/1.5.304...1.5.305) (2026-11-30)
 
 ### :repeat: Chores
