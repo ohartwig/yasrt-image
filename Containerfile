@@ -19,9 +19,9 @@
 # renovate: datasource=custom.tumbleweed-snapshot depName=aarch64
 ARG TW_SNAPSHOT_AARCH64=20261125.1795867220-2e2464ed-b5b05d23ce7bdd631452fa0814ebbfccad0e2d497291109708f7c70adc7f3074
 # renovate: datasource=custom.koh-snapshot depName=aarch64
-ARG KOH_SNAPSHOT_AARCH64=20261129.1795983578-b1dcc2846da5d085e1a2d73bc64b313619dc2a1946c709ce8dd9efe1f41516ca
+ARG KOH_SNAPSHOT_AARCH64=20261130.1796007338-a44d95125e11f537601585374ee3f2e12605f874b16a3f5575f07d44387b0e66
 
-FROM registry.ole-hartwig.eu/devops/images/tumbleweed-builder:1@sha256:6997fa8f2ca5b7b3cf01ad50fa9a8a92a97abd39bd1282bf2665546ab4298728 AS rootfs
+FROM registry.ole-hartwig.eu/devops/images/tumbleweed-builder:1@sha256:e7bf287beedb2acab77d2c79081d8ef208d4928f12f4e6265f506b6453cea4d4 AS rootfs
 ARG TW_SNAPSHOT_AARCH64
 ARG KOH_SNAPSHOT_AARCH64
 # @userland is bash as /bin/sh and the GNU tools; openssh-clients brings
