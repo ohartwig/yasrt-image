@@ -26,7 +26,8 @@ ARG TW_SNAPSHOT_AARCH64
 ARG KOH_SNAPSHOT_AARCH64
 # @userland is bash as /bin/sh and the GNU tools; openssh-clients brings
 # ssh-keygen (openssh-common). The yasrt user gets the UID the jobs run as.
-RUN koh-rootfs /rootfs --user yasrt:1000 @userland git-core gpg2 openssh-clients ca-certificates-mozilla
+COPY koh-lock/ /koh-lock/
+RUN koh-rootfs /rootfs --lock /koh-lock/rootfs.{arch}.lock --user yasrt:1000 @userland git-core gpg2 openssh-clients ca-certificates-mozilla
 
 FROM scratch
 COPY --from=rootfs /rootfs/ /
