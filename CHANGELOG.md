@@ -1,3 +1,9 @@
+## [1.6.0](https://git.ole-hartwig.eu/devops/images/yasrt/compare/1.5.315...1.6.0) (2026-12-01)
+
+### :sparkles: Features
+
+* lock the image's packages ([7b9754c](https://git.ole-hartwig.eu/devops/images/yasrt/commit/7b9754c42b90e2cbb146e30380df47d9fe84ef98))
+
 ## [1.5.315](https://git.ole-hartwig.eu/devops/images/yasrt/compare/1.5.314...1.5.315) (2026-12-01)
 
 ### :repeat: Continuous Integrations
