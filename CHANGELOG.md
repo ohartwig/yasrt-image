@@ -1,3 +1,13 @@
+## [1.5.314](https://git.ole-hartwig.eu/devops/images/yasrt/compare/1.5.313...1.5.314) (2026-12-01)
+
+### :repeat: Continuous Integrations
+
+* **deps:** update registry.ole-hartwig.eu/devops/ci-mirrors/container-scanning:8 docker digest to 385731a ([5978cbf](https://git.ole-hartwig.eu/devops/images/yasrt/commit/5978cbfca3b6eb42b826c72a982ca66112eda024))
+
+### :repeat: Chores
+
+* **deps:** update dependency aarch64 to v20261125.1795979694-fd5bca7d-ee1d51f1a4083eb655f33055dffec1bd15f811f5f120b279b1f51776f6b9a801 ([ba4f3d4](https://git.ole-hartwig.eu/devops/images/yasrt/commit/ba4f3d430d13b265d8d3d2e13b3683753eecb9d0))
+
 ## [1.5.313](https://git.ole-hartwig.eu/devops/images/yasrt/compare/1.5.312...1.5.313) (2026-11-30)
 
 ### :repeat: Chores
