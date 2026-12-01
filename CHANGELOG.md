@@ -1,3 +1,13 @@
+## [1.5.315](https://git.ole-hartwig.eu/devops/images/yasrt/compare/1.5.314...1.5.315) (2026-12-01)
+
+### :repeat: Continuous Integrations
+
+* **deps:** update registry.ole-hartwig.eu/devops/images/curl docker tag to v2.4.320 ([61edc64](https://git.ole-hartwig.eu/devops/images/yasrt/commit/61edc64f6dd14870c69bd17b7ca6655b9359a0d7))
+
+### :repeat: Chores
+
+* **deps:** update registry.ole-hartwig.eu/devops/images/tumbleweed-builder:1 docker digest to dfe88cb ([302db43](https://git.ole-hartwig.eu/devops/images/yasrt/commit/302db438974fb3833cc40362501f1dab04946f3f))
+
 ## [1.5.314](https://git.ole-hartwig.eu/devops/images/yasrt/compare/1.5.313...1.5.314) (2026-12-01)
 
 ### :repeat: Continuous Integrations
