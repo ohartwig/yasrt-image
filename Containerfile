@@ -17,9 +17,9 @@
 # One snapshot pin per architecture, moved by pinup
 # (custom.tumbleweed-snapshot), is the only package pin.
 # renovate: datasource=custom.tumbleweed-snapshot depName=aarch64
-ARG TW_SNAPSHOT_AARCH64=20261125.1795979694-fd5bca7d-ee1d51f1a4083eb655f33055dffec1bd15f811f5f120b279b1f51776f6b9a801
+ARG TW_SNAPSHOT_AARCH64=20261201.1796183152-3befcccd-275d197fecf2ac9c1b10922ecc2b5459760a75179e8767a42813163a7d30c96e
 # renovate: datasource=custom.koh-snapshot depName=aarch64
-ARG KOH_SNAPSHOT_AARCH64=20261130.1796069698-f01ea3a1581b318a2d6d9532f079d43b4a6c3c9f16777eb2d48e85c0cb7b3436
+ARG KOH_SNAPSHOT_AARCH64=20261202.1796252966-191794a7bfb75fbb44b7e7aed8ba421896c68f966b280a88dc110a0ca7249f2b
 
 FROM registry.ole-hartwig.eu/devops/images/tumbleweed-builder:1@sha256:b84c9c87e648d036d30421140d6dda2172d2ea47c80cc838a48d95f30547dec7 AS rootfs
 ARG TW_SNAPSHOT_AARCH64
