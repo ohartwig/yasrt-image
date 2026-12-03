@@ -1,3 +1,15 @@
+## [1.6.4](https://git.ole-hartwig.eu/devops/images/yasrt/compare/1.6.3...1.6.4) (2026-12-03)
+
+### :repeat: Continuous Integrations
+
+* **deps:** update registry.ole-hartwig.eu/devops/ci-mirrors/container-scanning:8 docker digest to e6501c4 ([dfffe3e](https://git.ole-hartwig.eu/devops/images/yasrt/commit/dfffe3e599a6876ae76338a1625572c957962366))
+* **deps:** update registry.ole-hartwig.eu/devops/images/curl docker tag to v2.5.3 ([89e1bc2](https://git.ole-hartwig.eu/devops/images/yasrt/commit/89e1bc2bd5406c76e9154ce269cec7f15da2d28f))
+* **deps:** update registry.ole-hartwig.eu/devops/ci-mirrors/container-scanning:8 docker digest to 00c67df ([eee09e5](https://git.ole-hartwig.eu/devops/images/yasrt/commit/eee09e54c5a2c0249952fac6a6f926c042347548))
+
+### :repeat: Chores
+
+* **deps:** update snapshots ([bed079a](https://git.ole-hartwig.eu/devops/images/yasrt/commit/bed079a1e67a0613053b4ea7b78e3628a1d4af43))
+
 ## [1.6.3](https://git.ole-hartwig.eu/devops/images/yasrt/compare/1.6.2...1.6.3) (2026-12-01)
 
 ### :repeat: Continuous Integrations
