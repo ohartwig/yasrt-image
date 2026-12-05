@@ -1,3 +1,13 @@
+## [1.6.5](https://git.ole-hartwig.eu/devops/images/yasrt/compare/1.6.4...1.6.5) (2026-12-05)
+
+### :repeat: Continuous Integrations
+
+* **deps:** update registry.ole-hartwig.eu/devops/images/curl docker tag to v2.5.4 ([889cc00](https://git.ole-hartwig.eu/devops/images/yasrt/commit/889cc00118e9e85d0e653889d67ec8b5afcb5b80))
+
+### :repeat: Chores
+
+* **deps:** update snapshots ([809b306](https://git.ole-hartwig.eu/devops/images/yasrt/commit/809b306b478b5a1009eb93ffaa754c6f942dfdf2))
+
 ## [1.6.4](https://git.ole-hartwig.eu/devops/images/yasrt/compare/1.6.3...1.6.4) (2026-12-03)
 
 ### :repeat: Continuous Integrations
