@@ -1,3 +1,17 @@
+## [1.6.6](https://git.ole-hartwig.eu/devops/images/yasrt/compare/1.6.5...1.6.6) (2026-12-10)
+
+### :bug: Fixes
+
+* **trust:** cosign.pub is the P-384 release-signing key ([3f29d56](https://git.ole-hartwig.eu/devops/images/yasrt/commit/3f29d566ef0a96dedee031f6b036a01d6111ee16))
+
+### :repeat: Continuous Integrations
+
+* **deps:** update registry.ole-hartwig.eu/devops/images/curl docker tag to v2.5.5 ([3e59950](https://git.ole-hartwig.eu/devops/images/yasrt/commit/3e5995022340712ca58dce5eef45feee33f908ae))
+
+### :repeat: Chores
+
+* **deps:** update dependency yasrt/cli to v1.14.10 ([a452833](https://git.ole-hartwig.eu/devops/images/yasrt/commit/a452833ddae364d6cc248e9acf30aed6f88dfe62))
+
 ## [1.6.5](https://git.ole-hartwig.eu/devops/images/yasrt/compare/1.6.4...1.6.5) (2026-12-05)
 
 ### :repeat: Continuous Integrations
