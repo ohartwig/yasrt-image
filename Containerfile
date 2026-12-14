@@ -17,11 +17,11 @@
 # One snapshot pin per architecture, moved by pinup
 # (custom.tumbleweed-snapshot), is the only package pin.
 # renovate: datasource=custom.tumbleweed-snapshot depName=aarch64
-ARG TW_SNAPSHOT_AARCH64=20261207.1797014593-313d36e4-30f1887660dabc1aa381b990a5c67addc46e2bfa663c1d263dfe7c7af0ff8f1a
+ARG TW_SNAPSHOT_AARCH64=20261212.1797150312-6753f374-79af6ee3d91b2026976b937500d2e134b8360bed127d3f43e517c82542a565fe
 # renovate: datasource=custom.koh-snapshot depName=aarch64
-ARG KOH_SNAPSHOT_AARCH64=20261212.1797085945-9ebbfcc027869488e9a02597e8f818d3ce2b83cbf44d9a1e8d79f9b940ce66eb
+ARG KOH_SNAPSHOT_AARCH64=20261214.1797250515-72184ff7f07384b8422571e4e515687ba8431cc7b5f4bb2e7860947f5ed728f2
 
-FROM registry.ole-hartwig.eu/devops/images/tumbleweed-builder:1@sha256:5d5baa4c711ab2d63e5ba9ee49616cce7322a1b51e8dc68e84b04c71eb9c3e2b AS rootfs
+FROM registry.ole-hartwig.eu/devops/images/tumbleweed-builder:1@sha256:f0cde069e6881017e381fa71473c984b2f4657142400ac159ad4a15379dea312 AS rootfs
 ARG TW_SNAPSHOT_AARCH64
 ARG KOH_SNAPSHOT_AARCH64
 # @userland is bash as /bin/sh and the GNU tools; openssh-clients brings
