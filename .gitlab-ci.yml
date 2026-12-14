@@ -101,7 +101,7 @@ fetch:binary:
   stage: fetch
   # Tag and digest: the bot's gitlabci manager reads a literal `image:` and moves
   # both (AUD-088-F13); a variable would be invisible to it.
-  image: registry.ole-hartwig.eu/devops/images/curl:2.5.11@sha256:0162b456b062fe365e95609ae946e683730f39942ddb82071692b4fb0f3dafcd
+  image: registry.ole-hartwig.eu/devops/images/curl:2.5.12@sha256:1d3dfb99f6522f90474d5483d80fccbda1d7ca52df80b3d01b4b182dba5d2128
   # Also on the default branch and on merge requests, not only on tags:
   # verify:containerfile builds the Containerfile for real and needs the binary
   # in the context exactly as the tag build does.
