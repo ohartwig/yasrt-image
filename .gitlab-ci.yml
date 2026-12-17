@@ -92,8 +92,8 @@ include:
       # A rolling major tag beside the immutable release tag, so consumers can
       # ask for "yasrt 1" rather than tracking this repository's own sequence.
       additional-tags: '1'
-      # verify:containerfile needs packages.wolfi.dev, which the general pool
-      # cannot reach; az1a is the IPv4-capable pool.
+      # The jobs that do not run buildkit. verify:containerfile, which needed
+      # az1a for packages.wolfi.dev, now follows buildkit-tags-config instead.
       tags-config:
       - az1a
 
@@ -149,7 +149,10 @@ build:buildkit:image:$CI_REGISTRY_IMAGE:
     - job: version
       artifacts: true
       optional: true
-  tags: [az1a]
+  # No `tags` here: the component sends this job to its buildkit-tags-config
+  # pool. Since 2026-12-13 only that pool runs seccomp unconfined, which
+  # rootless buildkit needs; the az1a pin this job carried until then failed
+  # with "fork/exec /proc/self/exe: operation not permitted".
   rules:
     - if: $CI_COMMIT_TAG
     - if: $CI_COMMIT_REF_NAME == $CI_DEFAULT_BRANCH && $CI_PIPELINE_SOURCE == "push"
