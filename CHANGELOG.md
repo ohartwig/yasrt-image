@@ -1,3 +1,24 @@
+## [1.6.10](https://git.ole-hartwig.eu/devops/images/yasrt/compare/1.6.9...1.6.10) (2026-12-17)
+
+### :bug: Fixes
+
+* **ci:** build on the buildkit pool, not az1a ([52238d5](https://git.ole-hartwig.eu/devops/images/yasrt/commit/52238d59f6da9c5d139516d353f936a6de98a5df))
+
+### :repeat: Continuous Integrations
+
+* **deps:** update registry.ole-hartwig.eu/devops/images/curl docker tag to v2.5.15 ([c682f99](https://git.ole-hartwig.eu/devops/images/yasrt/commit/c682f9970df7d3c2a007cb1cbfd46d5b00c7be12))
+* GitHub token for the mirror from OpenBao ([5bc10a3](https://git.ole-hartwig.eu/devops/images/yasrt/commit/5bc10a3bc6c3f12e1309e4422c83018b9b5d618b))
+* **deps:** update registry.ole-hartwig.eu/devops/images/curl docker tag to v2.5.14 ([4b580ed](https://git.ole-hartwig.eu/devops/images/yasrt/commit/4b580ed07d2422e1ee553692924c2a93af3b8a01))
+* **deps:** update registry.ole-hartwig.eu/devops/images/curl docker tag to v2.5.12 ([37a966d](https://git.ole-hartwig.eu/devops/images/yasrt/commit/37a966d3c7a9b91f5490ffffbffe60e521ec2e69))
+* **deps:** update registry.ole-hartwig.eu/devops/ci-mirrors/container-scanning:8 docker digest to 650ec1e ([5285bce](https://git.ole-hartwig.eu/devops/images/yasrt/commit/5285bce4d14354a5f559636d949193bf498ab2cc))
+
+### :repeat: Chores
+
+* **deps:** update snapshots ([d4213c1](https://git.ole-hartwig.eu/devops/images/yasrt/commit/d4213c1c9915eed9d3027fab774549b1a1fbda48))
+* **deps:** update snapshots ([5a7ec1f](https://git.ole-hartwig.eu/devops/images/yasrt/commit/5a7ec1f34dff3f62b329490cb58fe03aa5ab79e2))
+* **deps:** update dependency aarch64 to v20261215 ([2eec226](https://git.ole-hartwig.eu/devops/images/yasrt/commit/2eec22649d2d474e19123b646b6516b554e9667d))
+* **deps:** update snapshots ([719dc08](https://git.ole-hartwig.eu/devops/images/yasrt/commit/719dc08e50354753dc6065e91b673961c58951bd))
+
 ## [1.6.9](https://git.ole-hartwig.eu/devops/images/yasrt/compare/1.6.8...1.6.9) (2026-12-12)
 
 ### :repeat: Continuous Integrations
