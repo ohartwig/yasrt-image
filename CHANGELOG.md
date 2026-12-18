@@ -1,3 +1,9 @@
+## [1.6.12](https://git.ole-hartwig.eu/devops/images/yasrt/compare/1.6.11...1.6.12) (2026-12-18)
+
+### :repeat: Chores
+
+* **deps:** update snapshots ([1db5dba](https://git.ole-hartwig.eu/devops/images/yasrt/commit/1db5dba9af3b516b142c047fa6b1db88fd6fa95b))
+
 ## [1.6.11](https://git.ole-hartwig.eu/devops/images/yasrt/compare/1.6.10...1.6.11) (2026-12-18)
 
 ### :repeat: Chores
