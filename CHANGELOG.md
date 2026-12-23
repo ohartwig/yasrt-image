@@ -1,3 +1,9 @@
+## [1.6.15](https://git.ole-hartwig.eu/devops/images/yasrt/compare/1.6.14...1.6.15) (2026-12-23)
+
+### :repeat: Chores
+
+* **deps:** update snapshots ([40ed940](https://git.ole-hartwig.eu/devops/images/yasrt/commit/40ed9404377d23489d3f5325a484c7cad7966212))
+
 ## [1.6.14](https://git.ole-hartwig.eu/devops/images/yasrt/compare/1.6.13...1.6.14) (2026-12-22)
 
 ### :repeat: Continuous Integrations
