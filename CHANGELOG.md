@@ -1,3 +1,9 @@
+## [1.6.19](https://git.ole-hartwig.eu/devops/images/yasrt/compare/1.6.18...1.6.19) (2026-12-25)
+
+### :repeat: Chores
+
+* **deps:** update dependency aarch64 to v20261223.1798185212-22da3931-35cecd04343b646fb885068687e0d915308d5585ea0b2191a23086631b328e3d ([73885c0](https://git.ole-hartwig.eu/devops/images/yasrt/commit/73885c0f4f5e192a437b0ab90aad5e5c073102fe))
+
 ## [1.6.18](https://git.ole-hartwig.eu/devops/images/yasrt/compare/1.6.17...1.6.18) (2026-12-25)
 
 ### :repeat: Continuous Integrations
