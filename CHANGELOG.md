@@ -1,3 +1,13 @@
+## [1.6.18](https://git.ole-hartwig.eu/devops/images/yasrt/compare/1.6.17...1.6.18) (2026-12-25)
+
+### :repeat: Continuous Integrations
+
+* **deps:** update registry.ole-hartwig.eu/devops/images/curl docker tag to v2.5.21 ([cc4478b](https://git.ole-hartwig.eu/devops/images/yasrt/commit/cc4478be14e32b2e8f0b077530d3159c884a5abe))
+
+### :repeat: Chores
+
+* **deps:** update dependency aarch64 to v20261223 ([98345f8](https://git.ole-hartwig.eu/devops/images/yasrt/commit/98345f8871a60e57ed02a1ea193ed98119795f58))
+
 ## [1.6.17](https://git.ole-hartwig.eu/devops/images/yasrt/compare/1.6.16...1.6.17) (2026-12-24)
 
 ### :repeat: Continuous Integrations
