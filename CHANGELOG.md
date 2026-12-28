@@ -1,3 +1,13 @@
+## [1.6.21](https://git.ole-hartwig.eu/devops/images/yasrt/compare/1.6.20...1.6.21) (2026-12-28)
+
+### :repeat: Continuous Integrations
+
+* **deps:** update registry.ole-hartwig.eu/devops/ci-mirrors/container-scanning:8 docker digest to a13571f ([c8a6c86](https://git.ole-hartwig.eu/devops/images/yasrt/commit/c8a6c86d95aaa5d3aa37aaf718a08fae7d10c8ef))
+
+### :repeat: Chores
+
+* **deps:** update dependency yasrt/cli to v1.15.2 ([f59368c](https://git.ole-hartwig.eu/devops/images/yasrt/commit/f59368cefe0a2cd63666595b9a39a8e531d7108d))
+
 ## [1.6.20](https://git.ole-hartwig.eu/devops/images/yasrt/compare/1.6.19...1.6.20) (2026-12-27)
 
 ### :repeat: Continuous Integrations
